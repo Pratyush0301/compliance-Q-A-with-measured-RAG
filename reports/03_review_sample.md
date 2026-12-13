@@ -1,6 +1,12 @@
-# Manual check of 20 answers (basic_neutral_k5, development questions)
+# Check of 20 answers (basic_neutral_k5, development questions)
 
-For each: is every statement supported by the cited article? Mark yes / partly / no.
+Is every statement supported by the cited article?
+
+**Who checked:** a language model compared each answer with the article text. This is **not a human
+or legal review**, and one model judging another can miss errors.
+
+**Result:** yes 15, partly 4, no answer 1. No invented fact was found; the problems were dropped
+conditions, one misattributed sentence, one self-contradiction and one empty answer.
 
 ## q001: How quickly must a company tell the data protection regulator after discovering that personal data has leaked?
 
@@ -8,7 +14,7 @@ For each: is every statement supported by the cited article? Mark yes / partly /
 
 Gold: GDPR:33
 
-Supported: ____
+Supported: yes. Quoted from the article.
 
 ## q004: Below what age does a parent have to approve a child's consent for online services?
 
@@ -16,7 +22,7 @@ Supported: ____
 
 Gold: GDPR:8
 
-Supported: ____
+Supported: yes. Supported, but omits that the default age is 16, so it does not answer well.
 
 ## q005: Can someone withdraw permission they previously gave for their data to be used?
 
@@ -27,7 +33,7 @@ Yes, according to the extracts, a data subject can withdraw their consent. This 
 
 Gold: GDPR:7
 
-Supported: ____
+Supported: yes. The AI Act point is true but concerns real-world testing only, and was not asked.
 
 ## q013: What has to be recorded in the register of processing activities?
 
@@ -42,7 +48,7 @@ According to GDPR Art 30, the following information has to be recorded in the re
 
 Gold: GDPR:30
 
-Supported: ____
+Supported: yes. Cut off mid-list; processor records are missing.
 
 ## q014: When is an assessment of privacy risks required before starting a new kind of processing?
 
@@ -50,7 +56,7 @@ Supported: ____
 
 Gold: GDPR:35
 
-Supported: ____
+Supported: yes. Quoted from the article.
 
 ## q018: What is the largest fine for breaking the basic processing principles of data protection law?
 
@@ -58,7 +64,7 @@ Supported: ____
 
 Gold: GDPR:83
 
-Supported: ____
+Supported: yes
 
 ## q022: What technical and organisational safeguards should protect personal data?
 
@@ -70,7 +76,7 @@ Article 89 also mentions that for processing personal data for archiving purpose
 
 Gold: GDPR:32
 
-Supported: ____
+Supported: yes
 
 ## q031: What investigative powers do data protection regulators have?
 
@@ -78,7 +84,7 @@ Supported: ____
 
 Gold: GDPR:58
 
-Supported: ____
+Supported: yes. Quoted from the article.
 
 ## q034: Who inside a financial firm is ultimately responsible for managing technology risk?
 
@@ -86,7 +92,7 @@ According to [DORA Art 5], the management body of the financial entity shall bea
 
 Gold: DORA:5
 
-Supported: ____
+Supported: yes
 
 ## q035: How often must the technology risk framework of a financial entity be reviewed?
 
@@ -100,7 +106,7 @@ For non-microenterprises, the extract states:
 
 Gold: DORA:6
 
-Supported: ____
+Supported: partly. Attributes a sentence about non-microenterprises to the article that it does not contain.
 
 ## q037: Which criteria decide how serious a technology-related incident is?
 
@@ -108,7 +114,7 @@ Supported: ____
 
 Gold: DORA:18
 
-Supported: ____
+Supported: yes. Quoted from the article.
 
 ## q043: What powers does the Lead Overseer have over a critical technology provider?
 
@@ -121,7 +127,7 @@ The Lead Overseer has several powers over a critical technology provider as outl
 
 Gold: DORA:35
 
-Supported: ____
+Supported: yes
 
 ## q050: What penalties can regulators impose on firms that break the finance resilience rules?
 
@@ -137,7 +143,7 @@ These penalties are effective, proportionate, and dissuasive as per the regulati
 
 Gold: DORA:50
 
-Supported: ____
+Supported: partly. Drops the conditions on obtaining telecom records (national law, reasonable suspicion).
 
 ## q068: How can a researcher report a software flaw in a coordinated way?
 
@@ -145,7 +151,7 @@ Supported: ____
 
 Gold: NIS2:12
 
-Supported: ____
+Supported: yes. Quoted from the article.
 
 ## q091: Does synthetic media such as deepfakes need to be labelled?
 
@@ -155,7 +161,7 @@ NOT COVERED
 
 Gold: AIA:50
 
-Supported: ____
+Supported: partly. The quote is right, but the answer then says NOT COVERED.
 
 ## q099: Can high-risk AI be tried out in real-world conditions before release?
 
@@ -163,7 +169,7 @@ Yes, high-risk AI can be tried out in real-world conditions before release. Acco
 
 Gold: AIA:60
 
-Supported: ____
+Supported: partly. Drops the limit to Annex III systems and the conditions on testing.
 
 ## q103: What marking shows a high-risk AI system conforms to the rules?
 
@@ -171,7 +177,7 @@ CE marking. This is indicated in [AIA Art 48], which states that the CE marking 
 
 Gold: AIA:48
 
-Supported: ____
+Supported: yes. Simplifies when the mark may go on packaging instead.
 
 ## q104: Can a person affected by a high-risk AI decision ask for an explanation?
 
@@ -179,7 +185,7 @@ Supported: ____
 
 Gold: AIA:86
 
-Supported: ____
+Supported: yes. Quoted from the article.
 
 ## q106: Does a distributor become a provider if it substantially changes a high-risk system?
 
@@ -187,7 +193,7 @@ Supported: ____
 
 Gold: AIA:25
 
-Supported: ____
+Supported: no answer. Only a citation, with nothing to check.
 
 ## q107: What must importers check before placing a high-risk AI system on the EU market?
 
@@ -200,4 +206,4 @@ Supported: ____
 
 Gold: AIA:23
 
-Supported: ____
+Supported: yes

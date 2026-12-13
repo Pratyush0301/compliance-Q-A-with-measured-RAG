@@ -55,9 +55,13 @@ Full results: [reports/04_final_results.md](reports/04_final_results.md). Develo
 
 ## Limitations
 
-- **Faithfulness is not measured.** A correct citation does not show that every sentence of the
-  answer is supported. [reports/03_review_sample.md](reports/03_review_sample.md) holds 20 answers
-  for a manual check that has not been done.
+- **Faithfulness is only spot-checked.** In 20 development answers, 15 were fully supported by the
+  cited article, 4 partly (dropped conditions, a misattributed sentence, a contradiction) and 1 was
+  a bare citation. The check was done by a language model, not a person
+  ([reports/03_review_sample.md](reports/03_review_sample.md)).
+- **"Correct citation" overstates usefulness a little.** Found after the final run: of the 40 test
+  answers counted as correct, 2 are a bare citation with no text (38 of 57 is 0.67). 4 answers
+  also contain `NOT COVERED` after answering, and 7 appear cut off by the length limit.
 - **One question writer, no legal review.** The gold articles were checked only by finding a quoted
   phrase in the article; other articles may also answer a question. The unanswerable questions were
   checked after the final run by keyword search, which found no answer to any of them; that is not
