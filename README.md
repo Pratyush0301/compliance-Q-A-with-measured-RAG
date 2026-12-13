@@ -60,7 +60,8 @@ Full results: [reports/04_final_results.md](reports/04_final_results.md). Develo
   for a manual check that has not been done.
 - **One question writer, no legal review.** The gold articles were checked only by finding a quoted
   phrase in the article; other articles may also answer a question. The unanswerable questions were
-  not systematically verified against the texts.
+  checked after the final run by keyword search, which found no answer to any of them; that is not
+  proof that none exists.
 - **The texts are the versions as published in the Official Journal**, without later amendments or
   corrections.
 - English only; one local model; timings are from one laptop (RTX 4060, 8 GB).
