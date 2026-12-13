@@ -1,0 +1,145 @@
+{"question": "How quickly must a company tell the data protection regulator after discovering that personal data has leaked?", "gold": ["GDPR:33"], "stratum": "GDPR", "split": "dev", "id": "q001"}
+{"question": "When do the people whose data was exposed have to be informed directly about a breach?", "gold": ["GDPR:34"], "stratum": "GDPR", "split": "test", "id": "q002"}
+{"question": "What are the lawful grounds that allow an organisation to process personal data?", "gold": ["GDPR:6"], "stratum": "GDPR", "split": "dev", "id": "q003"}
+{"question": "Below what age does a parent have to approve a child's consent for online services?", "gold": ["GDPR:8"], "stratum": "GDPR", "split": "dev", "id": "q004"}
+{"question": "Can someone withdraw permission they previously gave for their data to be used?", "gold": ["GDPR:7"], "stratum": "GDPR", "split": "dev", "id": "q005"}
+{"question": "Which kinds of sensitive information are generally forbidden to process?", "gold": ["GDPR:9"], "stratum": "GDPR", "split": "test", "id": "q006"}
+{"question": "How long does an organisation have to answer a person's request about their own data?", "gold": ["GDPR:12"], "stratum": "GDPR", "split": "test", "id": "q007"}
+{"question": "In what situations can a person demand that their data be deleted?", "gold": ["GDPR:17"], "stratum": "GDPR", "split": "test", "id": "q008"}
+{"question": "May a person move their data from one service provider to another in a usable format?", "gold": ["GDPR:20"], "stratum": "GDPR", "split": "dev", "id": "q009"}
+{"question": "Can someone object to their data being used for direct marketing?", "gold": ["GDPR:21"], "stratum": "GDPR", "split": "test", "id": "q010"}
+{"question": "Do people have a right not to be judged purely by an algorithm?", "gold": ["GDPR:22"], "stratum": "GDPR", "split": "test", "id": "q011"}
+{"question": "What must be written into the agreement between a controller and a company that processes data on its behalf?", "gold": ["GDPR:28"], "stratum": "GDPR", "split": "dev", "id": "q012"}
+{"question": "What has to be recorded in the register of processing activities?", "gold": ["GDPR:30"], "stratum": "GDPR", "split": "dev", "id": "q013"}
+{"question": "When is an assessment of privacy risks required before starting a new kind of processing?", "gold": ["GDPR:35"], "stratum": "GDPR", "split": "dev", "id": "q014"}
+{"question": "When is an organisation obliged to appoint a data protection officer?", "gold": ["GDPR:37"], "stratum": "GDPR", "split": "test", "id": "q015"}
+{"question": "Can the person in charge of data protection be dismissed for doing that job?", "gold": ["GDPR:38"], "stratum": "GDPR", "split": "test", "id": "q016"}
+{"question": "Under what conditions may personal data be sent to a country outside the EU that the Commission has approved?", "gold": ["GDPR:45"], "stratum": "GDPR", "split": "test", "id": "q017"}
+{"question": "What is the largest fine for breaking the basic processing principles of data protection law?", "gold": ["GDPR:83"], "stratum": "GDPR", "split": "dev", "id": "q018"}
+{"question": "Who can claim damages if they suffer harm from unlawful processing?", "gold": ["GDPR:82"], "stratum": "GDPR", "split": "test", "id": "q019"}
+{"question": "Does European data protection law apply to a business with no office in the EU that sells to people there?", "gold": ["GDPR:3"], "stratum": "GDPR", "split": "dev", "id": "q020"}
+{"question": "Does data protection law cover a private individual's purely personal address book?", "gold": ["GDPR:2"], "stratum": "GDPR", "split": "test", "id": "q021"}
+{"question": "What technical and organisational safeguards should protect personal data?", "gold": ["GDPR:32"], "stratum": "GDPR", "split": "dev", "id": "q022"}
+{"question": "What does building privacy into systems from the start require?", "gold": ["GDPR:25"], "stratum": "GDPR", "split": "test", "id": "q023"}
+{"question": "How is 'pseudonymisation' defined?", "gold": ["GDPR:4"], "stratum": "GDPR", "split": "test", "id": "q024"}
+{"question": "What must a person be told at the moment their data is collected from them?", "gold": ["GDPR:13"], "stratum": "GDPR", "split": "dev", "id": "q025"}
+{"question": "What information is owed to someone when their data was obtained from another source?", "gold": ["GDPR:14"], "stratum": "GDPR", "split": "test", "id": "q026"}
+{"question": "What can a person get when they ask to see the data held about them?", "gold": ["GDPR:15"], "stratum": "GDPR", "split": "test", "id": "q027"}
+{"question": "How are two organisations that decide processing purposes together expected to divide duties?", "gold": ["GDPR:26"], "stratum": "GDPR", "split": "dev", "id": "q028"}
+{"question": "Where can an individual complain if they think their data rights were violated?", "gold": ["GDPR:77"], "stratum": "GDPR", "split": "dev", "id": "q029"}
+{"question": "Which authority takes the lead when processing crosses several member states?", "gold": ["GDPR:56"], "stratum": "GDPR", "split": "dev", "id": "q030"}
+{"question": "What investigative powers do data protection regulators have?", "gold": ["GDPR:58"], "stratum": "GDPR", "split": "dev", "id": "q031"}
+{"question": "Is it allowed to transfer data abroad on the basis of a person's explicit agreement?", "gold": ["GDPR:49"], "stratum": "GDPR", "split": "test", "id": "q032"}
+{"question": "Within how long after noticing a serious digital disruption must a financial firm report it, and to whom?", "gold": ["DORA:19"], "stratum": "DORA", "split": "dev", "id": "q033"}
+{"question": "Who inside a financial firm is ultimately responsible for managing technology risk?", "gold": ["DORA:5"], "stratum": "DORA", "split": "dev", "id": "q034"}
+{"question": "How often must the technology risk framework of a financial entity be reviewed?", "gold": ["DORA:6"], "stratum": "DORA", "split": "dev", "id": "q035"}
+{"question": "What backup arrangements must financial firms maintain?", "gold": ["DORA:12"], "stratum": "DORA", "split": "test", "id": "q036"}
+{"question": "Which criteria decide how serious a technology-related incident is?", "gold": ["DORA:18"], "stratum": "DORA", "split": "dev", "id": "q037"}
+{"question": "Which financial firms must carry out threat-led penetration tests, and how often?", "gold": ["DORA:26"], "stratum": "DORA", "split": "test", "id": "q038"}
+{"question": "What qualities must the people running advanced penetration tests have?", "gold": ["DORA:27"], "stratum": "DORA", "split": "test", "id": "q039"}
+{"question": "What must a contract with a technology service provider contain?", "gold": ["DORA:30"], "stratum": "DORA", "split": "test", "id": "q040"}
+{"question": "What should firms consider before depending heavily on one technology supplier?", "gold": ["DORA:29"], "stratum": "DORA", "split": "test", "id": "q041"}
+{"question": "How are technology suppliers chosen for direct European oversight?", "gold": ["DORA:31"], "stratum": "DORA", "split": "dev", "id": "q042"}
+{"question": "What powers does the Lead Overseer have over a critical technology provider?", "gold": ["DORA:35"], "stratum": "DORA", "split": "dev", "id": "q043"}
+{"question": "Can financial firms share information about cyber threats with each other?", "gold": ["DORA:45"], "stratum": "DORA", "split": "dev", "id": "q044"}
+{"question": "What must a firm learn and change after a major technology disruption?", "gold": ["DORA:13"], "stratum": "DORA", "split": "test", "id": "q045"}
+{"question": "How should a firm communicate with clients and the public during a technology crisis?", "gold": ["DORA:14"], "stratum": "DORA", "split": "test", "id": "q046"}
+{"question": "Are small and simple financial firms allowed a lighter technology risk regime?", "gold": ["DORA:16"], "stratum": "DORA", "split": "test", "id": "q047"}
+{"question": "Which kinds of businesses fall under the digital resilience rules for finance?", "gold": ["DORA:2"], "stratum": "DORA", "split": "test", "id": "q048"}
+{"question": "What does 'critical or important function' mean in financial digital resilience?", "gold": ["DORA:3"], "stratum": "DORA", "split": "test", "id": "q049"}
+{"question": "What penalties can regulators impose on firms that break the finance resilience rules?", "gold": ["DORA:50"], "stratum": "DORA", "split": "dev", "id": "q050"}
+{"question": "What should detection systems be able to do in a financial firm?", "gold": ["DORA:10"], "stratum": "DORA", "split": "dev", "id": "q051"}
+{"question": "What response and recovery plans are financial firms required to test?", "gold": ["DORA:11"], "stratum": "DORA", "split": "test", "id": "q052"}
+{"question": "What is required to identify and map technology assets and their dependencies?", "gold": ["DORA:8"], "stratum": "DORA", "split": "test", "id": "q053"}
+{"question": "How should access to systems be restricted to protect financial data?", "gold": ["DORA:9"], "stratum": "DORA", "split": "test", "id": "q054"}
+{"question": "What general principles apply to managing outsourced technology risk in finance?", "gold": ["DORA:28"], "stratum": "DORA", "split": "dev", "id": "q055"}
+{"question": "How must incident reports about payment problems be handled for credit institutions?", "gold": ["DORA:23"], "stratum": "DORA", "split": "dev", "id": "q056"}
+{"question": "Who has to be covered by the basic digital resilience testing programme?", "gold": ["DORA:24"], "stratum": "DORA", "split": "dev", "id": "q057"}
+{"question": "Which sectors are considered highly critical for network security rules?", "gold": ["NIS2:annex I"], "stratum": "NIS2", "split": "dev", "id": "q058"}
+{"question": "Which sectors are classed as other critical sectors in the cybersecurity directive?", "gold": ["NIS2:annex II"], "stratum": "NIS2", "split": "test", "id": "q059"}
+{"question": "What makes an organisation an essential rather than an important entity?", "gold": ["NIS2:3"], "stratum": "NIS2", "split": "test", "id": "q060"}
+{"question": "Do small companies fall under the cybersecurity directive?", "gold": ["NIS2:2"], "stratum": "NIS2", "split": "dev", "id": "q061"}
+{"question": "What minimum security measures must essential organisations have?", "gold": ["NIS2:21"], "stratum": "NIS2", "split": "dev", "id": "q062"}
+{"question": "How soon must an early warning be sent after a significant cyber incident?", "gold": ["NIS2:23"], "stratum": "NIS2", "split": "dev", "id": "q063"}
+{"question": "Are board members personally accountable for cybersecurity measures and must they be trained?", "gold": ["NIS2:20"], "stratum": "NIS2", "split": "test", "id": "q064"}
+{"question": "How much can an essential entity be fined for failing its cybersecurity duties?", "gold": ["NIS2:34"], "stratum": "NIS2", "split": "dev", "id": "q065"}
+{"question": "What must each country's national cybersecurity strategy include?", "gold": ["NIS2:7"], "stratum": "NIS2", "split": "test", "id": "q066"}
+{"question": "What are the national computer emergency response teams responsible for?", "gold": ["NIS2:11"], "stratum": "NIS2", "split": "test", "id": "q067"}
+{"question": "How can a researcher report a software flaw in a coordinated way?", "gold": ["NIS2:12"], "stratum": "NIS2", "split": "dev", "id": "q068"}
+{"question": "Which body helps member states cooperate strategically on network security?", "gold": ["NIS2:14"], "stratum": "NIS2", "split": "test", "id": "q069"}
+{"question": "What is the role of the network for managing large-scale cyber crises?", "gold": ["NIS2:16"], "stratum": "NIS2", "split": "test", "id": "q070"}
+{"question": "Which country has authority over a digital infrastructure company operating in several member states?", "gold": ["NIS2:26"], "stratum": "NIS2", "split": "dev", "id": "q071"}
+{"question": "What information must domain name registries keep about registrants?", "gold": ["NIS2:28"], "stratum": "NIS2", "split": "dev", "id": "q072"}
+{"question": "Can organisations voluntarily report near misses?", "gold": ["NIS2:30"], "stratum": "NIS2", "split": "test", "id": "q073"}
+{"question": "What supervisory tools can authorities use on essential organisations?", "gold": ["NIS2:32"], "stratum": "NIS2", "split": "dev", "id": "q074"}
+{"question": "How is supervision of important entities different in when it happens?", "gold": ["NIS2:33"], "stratum": "NIS2", "split": "test", "id": "q075"}
+{"question": "May member states require certified products to prove compliance?", "gold": ["NIS2:24"], "stratum": "NIS2", "split": "dev", "id": "q076"}
+{"question": "What happens when an infringement also involves a personal data breach?", "gold": ["NIS2:35"], "stratum": "NIS2", "split": "test", "id": "q077"}
+{"question": "Which uses of artificial intelligence are banned outright?", "gold": ["AIA:5"], "stratum": "AIA", "split": "dev", "id": "q078"}
+{"question": "When is an AI system considered high-risk?", "gold": ["AIA:6"], "stratum": "AIA", "split": "test", "id": "q079"}
+{"question": "Is AI used to screen job applicants treated as high-risk?", "gold": ["AIA:annex III"], "stratum": "AIA", "split": "dev", "id": "q080"}
+{"question": "Is AI used to decide whether someone gets credit treated as high-risk?", "gold": ["AIA:annex III"], "stratum": "AIA", "split": "test", "id": "q081"}
+{"question": "What risk management process must high-risk AI providers run?", "gold": ["AIA:9"], "stratum": "AIA", "split": "test", "id": "q082"}
+{"question": "What quality requirements apply to the data used to train high-risk AI?", "gold": ["AIA:10"], "stratum": "AIA", "split": "test", "id": "q083"}
+{"question": "What must the technical file for a high-risk AI system describe?", "gold": ["AIA:annex IV"], "stratum": "AIA", "split": "test", "id": "q084"}
+{"question": "Must high-risk AI systems keep logs automatically?", "gold": ["AIA:12"], "stratum": "AIA", "split": "test", "id": "q085"}
+{"question": "How must humans be able to supervise a high-risk AI system?", "gold": ["AIA:14"], "stratum": "AIA", "split": "dev", "id": "q086"}
+{"question": "How accurate and secure must high-risk AI systems be against attacks?", "gold": ["AIA:15"], "stratum": "AIA", "split": "test", "id": "q087"}
+{"question": "What are the duties of an organisation that uses, rather than builds, a high-risk AI system?", "gold": ["AIA:26"], "stratum": "AIA", "split": "dev", "id": "q088"}
+{"question": "Which users of high-risk AI must assess the impact on fundamental rights first?", "gold": ["AIA:27"], "stratum": "AIA", "split": "test", "id": "q089"}
+{"question": "Must people be told when they are talking to a chatbot?", "gold": ["AIA:50"], "stratum": "AIA", "split": "test", "id": "q090"}
+{"question": "Does synthetic media such as deepfakes need to be labelled?", "gold": ["AIA:50"], "stratum": "AIA", "split": "dev", "id": "q091"}
+{"question": "When is a general-purpose model presumed to pose systemic risk?", "gold": ["AIA:51"], "stratum": "AIA", "split": "test", "id": "q092"}
+{"question": "What documentation must providers of general-purpose AI models keep?", "gold": ["AIA:53"], "stratum": "AIA", "split": "test", "id": "q093"}
+{"question": "What extra duties apply to providers of general-purpose models with systemic risk?", "gold": ["AIA:55"], "stratum": "AIA", "split": "dev", "id": "q094"}
+{"question": "How are fines calculated for using a prohibited AI practice?", "gold": ["AIA:99"], "stratum": "AIA", "split": "test", "id": "q095"}
+{"question": "When do the AI rules on banned practices start to apply?", "gold": ["AIA:113"], "stratum": "AIA", "split": "test", "id": "q096"}
+{"question": "How long must serious incidents involving high-risk AI wait before being reported?", "gold": ["AIA:73"], "stratum": "AIA", "split": "dev", "id": "q097"}
+{"question": "What is a regulatory sandbox for AI and who sets it up?", "gold": ["AIA:57"], "stratum": "AIA", "split": "test", "id": "q098"}
+{"question": "Can high-risk AI be tried out in real-world conditions before release?", "gold": ["AIA:60"], "stratum": "AIA", "split": "dev", "id": "q099"}
+{"question": "How is an 'AI system' legally defined?", "gold": ["AIA:3"], "stratum": "AIA", "split": "dev", "id": "q100"}
+{"question": "Do organisations need to train their staff to understand AI?", "gold": ["AIA:4"], "stratum": "AIA", "split": "test", "id": "q101"}
+{"question": "What does a provider have to register before placing a high-risk system on the market?", "gold": ["AIA:49"], "stratum": "AIA", "split": "dev", "id": "q102"}
+{"question": "What marking shows a high-risk AI system conforms to the rules?", "gold": ["AIA:48"], "stratum": "AIA", "split": "dev", "id": "q103"}
+{"question": "Can a person affected by a high-risk AI decision ask for an explanation?", "gold": ["AIA:86"], "stratum": "AIA", "split": "dev", "id": "q104"}
+{"question": "Are AI systems used only for military purposes covered?", "gold": ["AIA:2"], "stratum": "AIA", "split": "dev", "id": "q105"}
+{"question": "Does a distributor become a provider if it substantially changes a high-risk system?", "gold": ["AIA:25"], "stratum": "AIA", "split": "dev", "id": "q106"}
+{"question": "What must importers check before placing a high-risk AI system on the EU market?", "gold": ["AIA:23"], "stratum": "AIA", "split": "dev", "id": "q107"}
+{"question": "How do the breach reporting deadlines differ between data protection law and the cybersecurity directive?", "gold": ["GDPR:33", "NIS2:23"], "stratum": "GDPR+NIS2", "split": "test", "id": "q108"}
+{"question": "How does the cybersecurity directive treat cases already covered by sector-specific finance rules?", "gold": ["NIS2:4"], "stratum": "NIS2", "split": "dev", "id": "q109"}
+{"question": "How do finance resilience rules relate to the cybersecurity directive for financial firms?", "gold": ["DORA:1"], "stratum": "DORA", "split": "dev", "id": "q110"}
+{"question": "Which fines are higher: the top data protection fine or the top fine for banned AI practices?", "gold": ["GDPR:83", "AIA:99"], "stratum": "AIA+GDPR", "split": "dev", "id": "q111"}
+{"question": "Does a company deploying high-risk AI have to reuse its provider information for a data protection impact assessment?", "gold": ["AIA:26"], "stratum": "AIA", "split": "dev", "id": "q112"}
+{"question": "May special categories of data be processed to detect bias in high-risk AI?", "gold": ["AIA:10"], "stratum": "AIA", "split": "test", "id": "q113"}
+{"question": "What management-body responsibilities for security appear in both the finance and cybersecurity rules?", "gold": ["DORA:5", "NIS2:20"], "stratum": "DORA+NIS2", "split": "dev", "id": "q114"}
+{"question": "Which rules require testing the effectiveness of security measures, for data controllers and financial firms?", "gold": ["GDPR:32", "DORA:24"], "stratum": "DORA+GDPR", "split": "test", "id": "q115"}
+{"question": "How long does copyright protection last for a software program in the EU?", "gold": [], "stratum": "none", "split": "dev", "id": "q116"}
+{"question": "What is the statutory minimum wage that EU employers must pay?", "gold": [], "stratum": "none", "split": "test", "id": "q117"}
+{"question": "Which cookie categories may a website set without asking, and how should the banner look?", "gold": [], "stratum": "none", "split": "dev", "id": "q118"}
+{"question": "What capital reserves must a crypto-asset issuer hold?", "gold": [], "stratum": "none", "split": "test", "id": "q119"}
+{"question": "How many days of paid annual leave is an employee entitled to?", "gold": [], "stratum": "none", "split": "test", "id": "q120"}
+{"question": "What is the standard rate of value added tax on digital services?", "gold": [], "stratum": "none", "split": "dev", "id": "q121"}
+{"question": "What is the maximum fine under the Digital Markets Act for gatekeepers?", "gold": [], "stratum": "none", "split": "test", "id": "q122"}
+{"question": "How quickly must an online platform remove illegal hate speech?", "gold": [], "stratum": "none", "split": "dev", "id": "q123"}
+{"question": "What are the emission limits for new passenger cars?", "gold": [], "stratum": "none", "split": "test", "id": "q124"}
+{"question": "Which encryption algorithm and key length must every company use to satisfy the law?", "gold": [], "stratum": "none", "split": "test", "id": "q125"}
+{"question": "What is the exact fine in euros for a first-time late breach notification?", "gold": [], "stratum": "none", "split": "test", "id": "q126"}
+{"question": "How much does it cost to have a high-risk AI system certified by a notified body?", "gold": [], "stratum": "none", "split": "test", "id": "q127"}
+{"question": "What annual salary must a data protection officer be paid?", "gold": [], "stratum": "none", "split": "dev", "id": "q128"}
+{"question": "How many cybersecurity staff must an essential entity employ?", "gold": [], "stratum": "none", "split": "dev", "id": "q129"}
+{"question": "Which commercial cloud providers have been designated as critical ICT third-party providers?", "gold": [], "stratum": "none", "split": "dev", "id": "q130"}
+{"question": "What is the deadline for a bank to restore all services after a cyberattack, in hours, for every firm?", "gold": [], "stratum": "none", "split": "test", "id": "q131"}
+{"question": "Which specific antivirus products are approved for essential entities?", "gold": [], "stratum": "none", "split": "dev", "id": "q132"}
+{"question": "How long must CCTV footage be stored before it must be deleted?", "gold": [], "stratum": "none", "split": "test", "id": "q133"}
+{"question": "What is the required minimum password length for user accounts?", "gold": [], "stratum": "none", "split": "test", "id": "q134"}
+{"question": "Which countries currently have an adequacy decision from the Commission?", "gold": [], "stratum": "none", "split": "dev", "id": "q135"}
+{"question": "What did the Court of Justice decide in the Schrems II case?", "gold": [], "stratum": "none", "split": "dev", "id": "q136"}
+{"question": "How does UK data protection law differ after Brexit?", "gold": [], "stratum": "none", "split": "test", "id": "q137"}
+{"question": "What are the rules for AI in the United States?", "gold": [], "stratum": "none", "split": "test", "id": "q138"}
+{"question": "What is the retention period for employee payroll records?", "gold": [], "stratum": "none", "split": "dev", "id": "q139"}
+{"question": "Which insurance must a company buy to cover data breaches?", "gold": [], "stratum": "none", "split": "test", "id": "q140"}
+{"question": "How should a consumer return a faulty product bought online?", "gold": [], "stratum": "none", "split": "test", "id": "q141"}
+{"question": "What licence is required to operate a payment institution?", "gold": [], "stratum": "none", "split": "dev", "id": "q142"}
+{"question": "What is the maximum interest rate a lender may charge?", "gold": [], "stratum": "none", "split": "dev", "id": "q143"}
+{"question": "How many members must a company board have?", "gold": [], "stratum": "none", "split": "dev", "id": "q144"}
+{"question": "What training hours per year must board members complete on cybersecurity?", "gold": [], "stratum": "none", "split": "dev", "id": "q145"}

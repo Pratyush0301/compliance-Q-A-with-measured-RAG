@@ -1,0 +1,44 @@
+seed: 42
+paths:
+  raw: data/raw
+  processed: data/processed
+  reports: reports
+source: http://publications.europa.eu/resource/celex/   # Accept: application/xhtml+xml, language eng
+acts:
+  GDPR: {celex: 32016R0679, number: "2016/679", articles: 99}
+  DORA: {celex: 32022R2554, number: "2022/2554", articles: 64}
+  NIS2: {celex: 32022L2555, number: "2022/2555", articles: 46}
+  AIA: {celex: 32024R1689, number: "2024/1689", articles: 113}
+chunking:
+  split_points_over: 1500   # articles without numbered paragraphs longer than this split by point
+  annex_piece_chars: 1500
+retrieval:
+  embed_model: BAAI/bge-small-en-v1.5       # MIT
+  query_prefix: "Represent this sentence for searching relevant passages: "
+  rerank_model: cross-encoder/ms-marco-MiniLM-L-6-v2   # Apache-2.0
+  window_chars: 1200
+  window_overlap: 200
+  rrf_k: 60
+  rerank_top: 30        # passages from the hybrid list that the cross-encoder re-scores
+answering:
+  model: qwen2.5:7b
+  url: http://127.0.0.1:11434/api/chat
+  num_ctx: 8192
+  max_tokens: 220
+  configs:                      # compared on dev questions only
+    basic_k5: {prompt: basic, k: 5, gate: false}
+    strict_k5: {prompt: strict, k: 5, gate: false}
+    strict_k8: {prompt: strict, k: 8, gate: false}
+    strict_k5_gate: {prompt: strict, k: 5, gate: true}
+    basic_neutral_k5: {prompt: basic_neutral, k: 5, gate: false}
+    strict_neutral_k5: {prompt: strict_neutral, k: 5, gate: false}
+final:                                   # frozen before the test questions are used
+  answering: basic_neutral_k5            # chosen for grounded citations (dev: 0.94 precision)
+  compare: [basic_k5, strict_k5]         # reported alongside, not chosen from
+  gate_threshold: -0.99                  # extractive baseline refuses below this re-ranker score
+  frozen_file: reports/04_frozen_settings.json
+  lock_file: reports/04_final_run.lock
+  expectations:
+    - Re-ranking keeps the best recall@1; recall@5 is not clearly better than dense or hybrid.
+    - The model beats the extractive baseline on balanced score, mainly through refusals.
+    - Test scores are somewhat below dev, since prompts and settings were chosen on dev.
